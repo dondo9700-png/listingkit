@@ -684,6 +684,10 @@ footer {
 .foot-links { display: flex; gap: 14px; }
 .foot-links button { font-size: 12px; color: var(--ink-3); font-weight: 600; }
 .foot-links button:hover { color: var(--ink); }
+.foot-badge { margin-top: 16px; }
+.foot-badge a { display: inline-block; line-height: 0; border-radius: 12px; opacity: 0.88; transition: opacity 0.15s ease; }
+.foot-badge a:hover { opacity: 1; }
+.foot-badge img { width: 220px; height: 48px; max-width: 100%; }
 
 /* ---------- 12. 토스트 / 모달 ---------- */
 .toast-wrap { position: fixed; left: 50%; bottom: 28px; transform: translateX(-50%); z-index: 90; display: grid; gap: 8px; pointer-events: none; }
@@ -1206,6 +1210,10 @@ footer {
         <button id="clearData">저장 내용 지우기</button>
         <span>v1.0.0</span>
       </div>
+    </div>
+    <div class="foot-badge">
+      <!-- 검은망고 등록 서비스 배지 (ref=listingkit · src=badge) -->
+      <a href="https://www.mangomarket.ai.kr/service/listingkit?ref=listingkit&amp;src=badge" target="_blank" rel="noopener"><img src="https://storage.googleapis.com/mango-verified-img/assets/img/bm/badge-light.svg" alt="리스팅킷 - 검은망고 등록 서비스" width="220" height="48" loading="lazy" decoding="async" /></a>
     </div>
     <p class="foot-note">
       · 모든 계산과 이미지 생성은 사용자의 브라우저 안에서만 이루어지며, 입력값을 서버로 전송하지 않습니다.<br />
